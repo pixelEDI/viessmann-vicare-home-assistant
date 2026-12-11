@@ -1,0 +1,13 @@
+# Lokale Zugangsdaten
+.env
+.env.*
+!.env.example
+
+# Logs und Cache-Dateien
+*.log
+.cache/
+__pycache__/
+
+# Betriebssystemdateien
+.DS_Store
+Thumbs.db
